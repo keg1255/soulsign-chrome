@@ -13,19 +13,19 @@
 			</label>
 			<label>
 				<span>掉线通知频率(秒),默认1小时</span>
-				<input v-model="config.notify_freq" type="number" />
+				<input v-model.number="config.notify_freq" type="number" />
 			</label>
 			<label>
 				<span>失败重试频率(秒),默认10分钟</span>
-				<input v-model="config.retry_freq" type="number" />
+				<input v-model.number="config.retry_freq" type="number" />
 			</label>
 			<label>
 				<span>任务循环频率(秒)</span>
-				<input v-model="config.loop_freq" type="number" />
+				<input v-model.number="config.loop_freq" type="number" />
 			</label>
 			<label>
 				<span>签到开始时间(秒),默认8点整</span>
-				<input v-model="config.begin_at" type="number" />
+				<input v-model.number="config.begin_at" type="number" />
 			</label>
 			<label>
 				<span>自动更新脚本</span>
@@ -33,11 +33,11 @@
 			</label>
 			<label>
 				<span>自动更新频率(秒),默认1天</span>
-				<input v-model="config.upgrade_freq" type="number" />
+				<input v-model.number="config.upgrade_freq" type="number" />
 			</label>
 			<label>
 				<span>任务超时限制(秒),默认60秒</span>
-				<input v-model="config.timeout" type="number" />
+				<input v-model.number="config.timeout" type="number" />
 			</label>
 			<label>
 				<span>通知推送URL,如:掉线时会通过这个URL推送通知,请使用$MSG占位符</span>
